@@ -269,6 +269,25 @@
       font-weight: 800;
     }
 
+    .developer-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 12px;
+      margin-top: 6px;
+    }
+
+    .contact.developer-site {
+      margin-top: 0;
+    }
+
+    .contact svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
     footer {
       text-align: center;
       color: var(--muted);
@@ -382,51 +401,55 @@
       <h1 lang="en">Privacy Policy</h1>
 
       <p class="subtitle" lang="ar">
-        توضّح هذه السياسة كيف يتعامل تطبيق <strong>احسم</strong> مع بياناتك. صُمم التطبيق ليعمل محليًا على جهازك، بدون
-        حسابات أو تتبع أو تخزين سحابي.
+        توضّح هذه السياسة كيف يتعامل تطبيق <strong>احسم</strong> مع بياناتك. صُمم التطبيق ليعمل محليًا على
+        جهازك، دون إرسال قراراتك تلقائيًا إلى خوادم خارجية، وبدون حسابات أو تتبع إعلاني.
       </p>
       <p class="subtitle" lang="en">
         This policy explains how the <strong>Decido</strong> app handles your data. The app is designed to work locally
-        on your device, without accounts, tracking, or cloud storage.
+        on your device without automatically sending your decisions to external servers, and without accounts or
+        advertising tracking.
       </p>
 
-      <div class="updated" dir="rtl" lang="ar">آخر تحديث: <bdi>9 يونيو 2026</bdi></div>
-      <div class="updated" dir="ltr" lang="en">Last updated: <bdi>June 9, 2026</bdi></div>
+      <div class="updated" dir="rtl" lang="ar">آخر تحديث: <bdi>5 ديسمبر 2026</bdi></div>
+      <div class="updated" dir="ltr" lang="en">Last updated: <bdi>December 5, 2026</bdi></div>
     </header>
 
     <div role="region" aria-label="Privacy summary" class="summary">
       <div class="summary-card">
         <strong lang="ar">لا حسابات</strong>
         <strong lang="en">No accounts</strong>
-        <span lang="ar">لا تحتاج إلى تسجيل دخول أو إنشاء حساب.</span>
-        <span lang="en">No sign-in or account creation is required.</span>
+        <span lang="ar">لا حاجة لتسجيل دخول أو إنشاء حساب.</span>
+        <span lang="en">No sign-in or account creation required.</span>
       </div>
       <div class="summary-card">
-        <strong lang="ar">بيانات محلية</strong>
-        <strong lang="en">Local data</strong>
-        <span lang="ar">قراراتك وإعداداتك محفوظة على جهازك.</span>
-        <span lang="en">Your decisions and settings are stored on your device.</span>
+        <strong lang="ar">تخزين محلي</strong>
+        <strong lang="en">Local Storage</strong>
+        <span lang="ar">تُحفظ قراراتك وقوالبك الشخصية وبياناتها محليًا، ولا يرسلها التطبيق تلقائيًا إلى خدمات
+          خارجية.</span>
+        <span lang="en">Your decisions, personal templates, and their data are stored locally and are not automatically
+          sent by the app to external services.</span>
       </div>
       <div class="summary-card">
         <strong lang="ar">لا تتبع</strong>
         <strong lang="en">No tracking</strong>
-        <span lang="ar">لا نستخدم بياناتك للإعلانات أو التحليلات.</span>
-        <span lang="en">We do not use your data for ads or analytics.</span>
+        <span lang="ar">لا نستخدم بياناتك للإعلانات أو التحليلات السلوكية.</span>
+        <span lang="en">We do not use your data for advertising or behavioral tracking.</span>
       </div>
     </div>
 
     <section>
       <h2 lang="ar">1. معلومات التطبيق والمطور</h2>
       <h2 lang="en">1. App and Developer Information</h2>
-      <p lang="ar">يوضح هذا القسم المعلومات الأساسية الخاصة بالتطبيق والمطور المسؤول عنه.</p>
-      <p lang="en">This section provides the basic information about the app and its developer.</p>
+      <p lang="ar">يوضح هذا القسم البيانات التعريفية الأساسية للتطبيق ووسيلة التواصل مع المطور المسؤول عنه:</p>
+      <p lang="en">This section provides the basic identification details of the app and contact information for its
+        developer:</p>
 
       <div class="info-grid">
         <div class="info-item">
           <strong lang="ar">اسم التطبيق</strong>
           <strong lang="en">App name</strong>
-          <span lang="ar">احسم</span>
-          <span lang="en">Decido</span>
+          <span lang="ar">احسم - مساعد اتخاذ القرار</span>
+          <span lang="en">Decido - Decision Assistant</span>
         </div>
         <div class="info-item">
           <strong lang="ar">نوع التطبيق</strong>
@@ -437,234 +460,542 @@
         <div class="info-item">
           <strong lang="ar">اسم المطور</strong>
           <strong lang="en">Developer name</strong>
-          <span lang="ar">Yirow</span>
-          <span lang="en">Yirow</span>
+          <div class="developer-row">
+            <span lang="ar">Yirow</span>
+            <span lang="en">Yirow</span>
+            <a class="contact developer-site" href="https://yirow-dev.web.app/ar/" target="_blank"
+              rel="noopener noreferrer" lang="ar">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M2 12h20"></path>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                </path>
+              </svg>
+              <span>الموقع الرسمي للمطوّر</span>
+            </a>
+            <a class="contact developer-site" href="https://yirow-dev.web.app/en/" target="_blank"
+              rel="noopener noreferrer" lang="en">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M2 12h20"></path>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                </path>
+              </svg>
+              <span>Official developer website</span>
+            </a>
+          </div>
         </div>
         <div class="info-item">
           <strong lang="ar">البريد الإلكتروني للتواصل</strong>
           <strong lang="en">Contact email</strong>
-          <span>Yirow.dev@gmail.com</span>
+          <span><a class="contact" href="mailto:Yirow.dev@gmail.com">Yirow.dev@gmail.com</a></span>
         </div>
       </div>
     </section>
 
     <section>
-      <h2 lang="ar">2. من نحن</h2>
+      <h2 lang="ar">2. عن التطبيق</h2>
       <h2 lang="en">2. About the App</h2>
-      <p lang="ar"><strong>احسم</strong> هو تطبيق يساعدك على مقارنة الخيارات واتخاذ قراراتك اليومية بوضوح، من خلال
-        معايير وأوزان ونتيجة مرتبة، مع إمكانية حفظ القرارات محليًا والرجوع إليها لاحقًا.</p>
-      <p lang="en"><strong>Decido</strong> helps you compare options and make everyday decisions more clearly using
-        criteria, weights, and ranked results, with the ability to save decisions locally and review them later.</p>
+      <p lang="ar">احسم هو تطبيق يساعدك على مقارنة الخيارات وفق معايير وأوزان وشروط إلزامية اختيارية، وفهم
+        النتائج وحدودها، واختبار افتراضات القرار، وتسجيل اختيارك الفعلي ومراجعة تجربتك لاحقًا. تُعالج هذه البيانات
+        محليًا على جهازك. ويقدم التطبيق مساعدة عقلانية لا تمنح يقينًا زائفًا ولا تستبدل التقدير الإنساني لصاحب القرار.
+      </p>
+      <p lang="en">Decido helps you compare options using criteria, weights, and optional mandatory conditions,
+        understand results and their limitations, explore decision assumptions, record your actual choice, and review
+        your experience later. These data are processed locally on your device. The app supports rational
+        decision-making without providing false certainty or replacing your personal judgment.</p>
     </section>
 
     <section>
       <h2 lang="ar">3. البيانات التي لا نجمعها</h2>
       <h2 lang="en">3. Data We Do Not Collect</h2>
-      <p lang="ar">لا يتطلب تطبيق احسم إنشاء حساب، ولا يطلب منك إدخال اسمك أو بريدك أو رقم هاتفك لاستخدام التطبيق.</p>
+      <p lang="ar">لا يتطلب تطبيق احسم إنشاء حساب، ولا يطلب منك إدخال اسمك أو بريدك الإلكتروني أو رقم هاتفك لاستخدام
+        ميزاته الأساسية:</p>
       <p lang="en">Decido does not require an account and does not ask you to enter your name, email address, or phone
-        number to use the app.</p>
+        number to use its core features:</p>
       <ul lang="ar">
         <li>لا نجمع بيانات تعريف شخصية لاستخدام التطبيق الأساسي.</li>
-        <li>لا نبيع بيانات المستخدمين.</li>
-        <li>لا نستخدم تتبعًا إعلانيًا أو تحليلات داخل التطبيق.</li>
-        <li>لا نستخدم خادمًا خارجيًا لتخزين قراراتك.</li>
+        <li>لا نبيع أو نؤجر بيانات المستخدمين لأي طرف ثالث.</li>
+        <li>لا نستخدم أدوات تتبع إعلاني أو حزم تحليلات سلوكية داخل التطبيق.</li>
+        <li>لا نستخدم خوادم خارجية لتخزين قراراتك أو معالجتها سحابيًا.</li>
+        <li><strong>البيانات المدخلة محليًا:</strong> تُحفظ قراراتك وقوالبك الشخصية والنصوص والمعلومات التي تدخلها داخل
+          التطبيق على جهازك، ولا يحصل المطور على محتواها تلقائيًا. وقد تصل إليه معلومات تختار أنت إرسالها طوعًا، مثل نص
+          رسالة تواصل أو ملف تختار مشاركته معه.</li>
       </ul>
       <ul lang="en">
         <li>We do not collect personal identifiers for the core app experience.</li>
-        <li>We do not sell user data.</li>
-        <li>We do not use advertising tracking or in-app analytics.</li>
-        <li>We do not use an external server to store your decisions.</li>
+        <li>We do not sell or rent user data to third parties.</li>
+        <li>We do not use advertising tracking or behavioral analytics SDKs inside the app.</li>
+        <li>We do not use external servers to store or process your decisions in the cloud.</li>
+        <li><strong>Locally entered data:</strong> Your decisions, personal templates, and the text and information you
+          enter in the app are stored on your device. The developer does not automatically receive their contents.
+          Information may reach the developer if you voluntarily choose to send it, such as a contact message or a file
+          you decide to share.</li>
       </ul>
     </section>
 
     <section>
       <h2 lang="ar">4. البيانات المحفوظة على جهازك</h2>
       <h2 lang="en">4. Data Stored on Your Device</h2>
-      <p lang="ar">لحفظ تجربتك داخل التطبيق، يتم تخزين بيانات التطبيق محليًا على جهازك فقط، مثل:</p>
-      <p lang="en">To keep your in-app experience working, app data is stored locally on your device only, such as:</p>
+      <p lang="ar">لتمكين التطبيق من العمل ومتابعة قراراتك دون اتصال، يتم تخزين البيانات التالية محليًا داخل مساحة
+        التطبيق على جهازك:</p>
+      <p lang="en">To allow the app to operate and track your decisions offline, the following data is stored locally
+        within the app space on your device:</p>
       <ul lang="ar">
-        <li>القرارات المحفوظة، الخيارات، المعايير، الأوزان، والنتائج.</li>
-        <li>الملاحظات الاختيارية المرتبطة بالقرارات.</li>
-        <li>حالة الأرشفة وتاريخها عند استخدام الأرشفة.</li>
-        <li>عملة القرار كقيمة عرض فقط، دون تحويل أسعار.</li>
-        <li>المسودات غير المكتملة لاستعادة آخر قرار لم يكتمل.</li>
-        <li>إعدادات اللغة، المظهر، والعملة الافتراضية للقرارات الجديدة.</li>
+        <li>القرارات المحفوظة، والخيارات، والمعايير ووحداتها وأوزانها وتقييماتها والشروط الإلزامية والنتائج وحالات
+          الأهلية وأسبابها ونوع القالب.</li>
+        <li>الملاحظات الاختيارية التوثيقية المرتبطة بالقرارات (بحد أقصى 5,000 حرف).</li>
+        <li>هدف القرار الاختياري، ومبررات التقييم أو مصادره النصية، وحالة الحاجة إلى مراجعة تلك المبررات.</li>
+        <li>الاختيار الفعلي الذي تسجله، بما في ذلك الخيار المختار أو تسجيل عدم اختيار أي بديل، وسبب الاختيار وتاريخه عند
+          إدخالهما.</li>
+        <li>سجلات مراجعات النتائج، بما فيها تاريخ المراجعة والاختيار المرتبط بها والرضا ومدى تحقق التوقعات وما تعلمته،
+          بحسب ما تسجله.</li>
+        <li>القوالب الشخصية التي تحفظها، بما فيها أسماؤها وتعريفات معاييرها وأنواعها ووحداتها وأوزانها واتجاهاتها.</li>
+        <li>معرفات وروابط القرارات المشتقة من قرارات سابقة، ومعلومات ارتباط الخيارات والمعايير بين النسخ المباشرة.</li>
+        <li>علامات تشير إلى بعض البيانات الشخصية التي سبق استبعادها اختياريًا من ملفات النقل.</li>
+        <li>مواعيد المراجعة المجدولة محليًا وحالتها.</li>
+        <li>حالة الأرشفة وتاريخها عند أرشفة قرار.</li>
+        <li>عملة القرار بوصفها وحدة للقيم المالية وشروطها، دون إجراء تحويل تلقائي للعملات.</li>
+        <li>المسودة غير المكتملة وبياناتها اللازمة لاستئناف القرار، بما فيها الشروط والسياق والمبررات عند إدخالها.</li>
+        <li>تفضيلات التطبيق: المظهر، واللغة، والعملة الافتراضية للقرارات الجديدة، وحالة شاشة الترحيب، وآخر إصدار تمت
+          مشاهدته لشاشة ما الجديد، والوقت الافتراضي للتذكيرات السريعة، وتفضيل إظهار عنوان القرار في الإشعارات.</li>
+        <li>بيانات محلية محدودة عن آخر إنشاء ناجح لنسخة احتياطية شاملة، تشمل وقت الإنشاء وعدد القرارات وبصمة رقمية
+          لمحتوى القرارات والقوالب الشخصية المحمول. وتستخدم للتحقق من الحداثة دون إرسالها إلى المطور أو تضمين سجل
+          الحداثة في ملفات JSON المصدّرة.</li>
       </ul>
       <ul lang="en">
-        <li>Saved decisions, options, criteria, weights, and results.</li>
-        <li>Optional notes attached to decisions.</li>
-        <li>Archive status and archive date when archiving is used.</li>
-        <li>The decision currency as a display value only, without currency conversion.</li>
-        <li>Incomplete drafts used to restore the last unfinished decision.</li>
-        <li>Language, appearance, and default currency settings for new decisions.</li>
+        <li>Saved decisions, options, criteria and their units, weights, ratings, mandatory conditions, results,
+          eligibility statuses and their reasons, and template type.</li>
+        <li>Optional contextual notes attached to decisions (up to 5,000 characters).</li>
+        <li>Optional decision goals, rating rationales or textual sources, and indicators of whether those rationales
+          need review.</li>
+        <li>Your recorded actual choice, including a selected option or an explicit decision to choose none, and its
+          reason and date when provided.</li>
+        <li>Outcome review records, including review dates, associated choices, satisfaction, expectations, and lessons
+          learned, as recorded by you.</li>
+        <li>Personal templates you save, including their names and criterion definitions, types, units, weights, and
+          directions.</li>
+        <li>Identifiers and relationships between derived decisions and their direct originals, including links between
+          corresponding options and criteria.</li>
+        <li>Indicators identifying certain personal data previously omitted from transfer files by choice.</li>
+        <li>Locally scheduled review dates and their status.</li>
+        <li>Archive status and date when a decision is archived.</li>
+        <li>Decision currency as the unit of financial values and their conditions, without automatic currency
+          conversion.</li>
+        <li>The unfinished draft and the data needed to resume it, including conditions, context, and rationales when
+          entered.</li>
+        <li>App preferences: appearance theme, language, default currency for new decisions, onboarding completion
+          state, the last-viewed version of What's New, default time for quick reminders, and the preference for showing
+          decision titles in notifications.</li>
+        <li>Limited local information about the last successful creation of a full backup, including its creation time,
+          decision count, and a digital fingerprint of the portable decision and personal template content. This
+          information is used to check backup freshness, is not sent to the developer, and the local freshness record is
+          not included in exported JSON files.</li>
       </ul>
-      <div class="note" lang="ar">حذف بيانات التطبيق أو إلغاء تثبيته قد يؤدي إلى حذف القرارات والإعدادات المحفوظة
-        محليًا.</div>
-      <div class="note" lang="en">Deleting the app data or uninstalling the app may delete locally saved decisions and
-        settings.</div>
+      <p lang="ar">تُعالج تعديلات مختبر القرار ونتائج تحليل الاستقرار والمثال التعليمي محليًا في حالات مؤقتة، ولا تُحفظ
+        تلقائيًا ضمن قراراتك أو ملفات النسخ الاحتياطي. ويمكنك إنشاء مسودة فعلية من المختبر باختيار صريح. ولا يغيّر
+        المثال التعليمي قراراتك أو مسودتك أو قوالبك الشخصية أو حالة إتمام الترحيب.</p>
+      <p lang="en">Decision Lab changes, stability analysis results, and the interactive example are processed locally
+        in temporary states and are not automatically saved as part of your decisions or backup files. You may
+        explicitly choose to create a real draft from the Decision Lab. The interactive example does not modify your
+        decisions, draft, personal templates, or onboarding completion state.</p>
+      <p lang="ar">قد تشمل خدمات النسخ الاحتياطي التي يوفرها نظام تشغيل جهازك بعض بيانات التطبيق، بحسب إعدادات جهازك
+        وسياسات النظام. وتخضع هذه الخدمات لإعداداتك وسياسات الخصوصية الخاصة بمزودها، ولا يدير تطبيق احسم خدمة نسخ
+        احتياطي سحابية خاصة به.</p>
+      <p lang="en">Backup services provided by your device's operating system may include some app data, depending on
+        your device settings and system policies. These services are governed by your settings and their providers'
+        privacy policies. Decido does not operate its own cloud backup service.</p>
+      <div class="note" lang="ar">قد يؤدي مسح بيانات التطبيق أو إلغاء تثبيته إلى فقدان القرارات والقوالب الشخصية
+        والملاحظات والاختيارات والمراجعات والسياق والمبررات والمسودة والإعدادات المحلية. لا يوفر احسم خدمة مزامنة سحابية
+        لاستعادتها تلقائيًا. ويمكنك الاحتفاظ بنسخة JSON شاملة من قراراتك المكتملة وقوالبك الشخصية قبل إزالة التطبيق،
+        علمًا بأن النسخة لا تشمل المسودة أو تفضيلات التطبيق.</div>
+      <div class="note" lang="en">Clearing app data or uninstalling the app may result in the loss of locally stored
+        decisions, personal templates, notes, actual choices, reviews, context, rationales, the draft, and settings.
+        Decido does not provide a cloud synchronization service to automatically restore them. You can export a full
+        JSON backup of your completed decisions and personal templates before removing the app, noting that the backup
+        does not include the draft or app preferences.</div>
     </section>
 
     <section>
-      <h2 lang="ar">5. الإشعارات والتذكيرات</h2>
-      <h2 lang="en">5. Notifications and Reminders</h2>
-      <p lang="ar">يتيح لك التطبيق تعيين تذكير محلي لمراجعة قرار لاحقًا. يتم إنشاء هذه الإشعارات وإدارتها على جهازك.</p>
-      <p lang="en">The app lets you set local reminders to review a decision later. These notifications are created and
-        managed on your device.</p>
+      <h2 lang="ar">5. الإشعارات والتذكيرات ومواعيد المراجعة</h2>
+      <h2 lang="en">5. Notifications, Reminders, and Review Schedules</h2>
+      <p lang="ar">يتيح لك التطبيق تحديد موعد محلي لمراجعة القرار وجدولة تنبيه تذكيري على جهازك:</p>
+      <p lang="en">The app allows setting local review dates and scheduling reminder notifications on your device:</p>
       <ul lang="ar">
-        <li>لا يُطلب إذن الإشعارات إلا عند إضافة تذكير لقرار.</li>
-        <li>يمكنك إلغاء التذكير أو تعيين تذكير جديد من داخل التطبيق.</li>
-        <li>عند حذف قرار، يتم إلغاء التذكير المرتبط به إن وجد.</li>
-        <li>عند استيراد نسخة احتياطية، لا تتم استعادة التذكيرات كإشعارات مجدولة تلقائيًا.</li>
+        <li>تُدار الإشعارات محليًا عبر نظام تشغيل جهازك ولا تتطلب خوادم إشعارات خارجية.</li>
+        <li>تكون الإشعارات الجديدة عامة المحتوى افتراضيًا، ولا تتضمن عنوان القرار أو أسماء خياراته أو معاييره أو شروطه
+          أو تقييماته أو نتائجه أو ملاحظاته أو الاختيار الفعلي أو مراجعات النتائج أو الهدف والمبررات. ويمكنك تفعيل إظهار
+          عنوان القرار اختياريًا من الإعدادات، وقد يظهر عندئذ على شاشة القفل بحسب إعدادات جهازك. ولا يؤدي تغيير هذا
+          التفضيل إلى تعديل الإشعارات المجدولة سابقًا تلقائيًا.</li>
+        <li>يُطلب إذن الإشعارات عند الحاجة إلى جدولة تنبيه لقرار محدد أو إعادة محاولة جدولة تنبيهه بناءً على إجراء منك،
+          ولا يُطلب لمجرد تشغيل التطبيق.</li>
+        <li>حفظ تاريخ الموعد محليًا مستقل عن منح إذن الإشعارات؛ وتظهر القرارات المستحقة للمراجعة داخل التطبيق حتى عند
+          عدم وصول إشعار النظام أو تعطيله.</li>
+        <li>يمكنك حفظ مراجعة لنتيجة القرار دون إنهاء موعد المراجعة القائم، أو اختيار حفظها وإنهاء الاستحقاق معًا، أو
+          إنهاء الاستحقاق دون تسجيل تقييم. وعند اختيار حفظ المراجعة وإنهاء الموعد، تُحفظ التغييرات محليًا أولًا، ثم
+          يحاول التطبيق إلغاء إشعار النظام المرتبط، وقد يتعذر إلغاؤه بسبب إخفاق نظام التشغيل.</li>
+        <li>يمكنك تأجيل مراجعة القرار المستحق وتخصيص الوقت الافتراضي للتذكيرات السريعة. ولا يؤدي تغيير الوقت الافتراضي
+          إلى تعديل المواعيد المحفوظة مسبقًا.</li>
+        <li>أرشفة القرار تتيح خيار إلغاء التذكير ولا تلغيه تلقائيًا، فيبقى التذكير قائمًا ما لم تختر إلغاءه.</li>
+        <li>عند حذف قرار، يحاول التطبيق إلغاء الإشعار المرتبط به دون التأثير على إشعارات القرارات الأخرى. وقد يتعذر
+          الإلغاء في بعض حالات فشل نظام التشغيل.</li>
+        <li>عند تعذر جدولة التنبيه، يظل موعد المراجعة المحلي محفوظًا إذا نجح حفظه، ويمكن إعادة محاولة جدولة التنبيه
+          للمواعيد المستقبلية المؤهلة. وقد يبقى إشعار سابق لدى نظام التشغيل إذا تعذر إلغاؤه أو تحديثه.</li>
+        <li>لا تُستعاد مواعيد المراجعة للقرارات المستوردة، ولا تُجدول لها إشعارات تلقائيًا (مع إمكانية استعادة المراجعات
+          التاريخية والاختيارات الفعلية المضمنة في الملف). يمكنك تحديد مواعيد جديدة بعد الاستيراد، دون التأثير على
+          تذكيرات قراراتك الموجودة مسبقًا.</li>
+        <li>يعتمد تسليم الإشعارات في وقتها على سياسات نظام التشغيل وإدارة الطاقة وتوفير البطارية في جهازك.</li>
       </ul>
       <ul lang="en">
-        <li>Notification permission is requested only when you add a reminder to a decision.</li>
-        <li>You can cancel or reschedule a reminder from inside the app.</li>
-        <li>When a decision is deleted, its associated reminder is canceled if one exists.</li>
-        <li>When importing a backup, reminders are not automatically restored as scheduled notifications.</li>
+        <li>Notifications are managed locally by your device operating system without external notification servers.
+        </li>
+        <li>New notifications use generic content by default and do not include the decision title, option names,
+          criteria, conditions, ratings, results, notes, actual choice, outcome reviews, goals, or rationales. You may
+          optionally enable decision titles in notifications through the app settings, in which case the title may
+          appear on your lock screen depending on your device settings. Changing this preference does not automatically
+          modify previously scheduled notifications.</li>
+        <li>Notification permission is requested when needed to schedule a reminder for a specific decision or retry its
+          scheduling following an action initiated by you. It is not requested merely because the app is launched.</li>
+        <li>Saving the review date locally is independent of notification permission; decisions due for review appear
+          inside the app even if the system notification is disabled or fails to arrive.</li>
+        <li>You may save an outcome review without completing the existing review schedule, choose to save the review
+          and complete the scheduled review together, or complete the scheduled review without recording an evaluation.
+          When saving a review and completing its schedule together, changes are saved locally first, after which the
+          app attempts to cancel the associated system notification. Cancellation may fail due to operating system
+          issues.</li>
+        <li>You can postpone a due decision review and customize the default time for quick reminders. Changing the
+          default time does not modify previously saved review schedules.</li>
+        <li>Archiving a decision offers the option to cancel the reminder and does not cancel it automatically; the
+          reminder remains active unless you choose to cancel it.</li>
+        <li>When a decision is deleted, the app attempts to cancel its associated notification without affecting
+          notifications for other decisions. Cancellation may fail in certain operating system failure conditions.</li>
+        <li>If notification scheduling fails, the local review date remains available if it has been successfully saved,
+          and scheduling may be retried for eligible future review dates. A previous notification may remain with the
+          operating system if its cancellation or update fails.</li>
+        <li>Review dates are not restored for imported decisions, and no notifications are scheduled automatically
+          (while historical reviews and actual choices included in the file can be restored). You can set new review
+          dates after importing without affecting reminders for your existing decisions.</li>
+        <li>Timely notification delivery depends on operating system policies and battery optimization settings on your
+          device.</li>
       </ul>
     </section>
 
     <section>
       <h2 lang="ar">6. المشاركة والتصدير والنسخ الاحتياطي</h2>
       <h2 lang="en">6. Sharing, Export, and Backup</h2>
-      <p lang="ar">يوفر التطبيق خيارات محلية لمشاركة أو تصدير قراراتك عند اختيارك ذلك.</p>
-      <p lang="en">The app provides local options to share or export your decisions when you choose to do so.</p>
+      <p lang="ar">يوفر التطبيق خيارات محلية لمشاركة النتائج أو تصدير القرارات المكتملة بناءً على اختيارك:</p>
+      <p lang="en">The app provides local options to share results or export completed decisions based on your choice:
+      </p>
       <ul lang="ar">
-        <li>يمكن مشاركة نتيجة القرار كنص أو صورة عبر نظام المشاركة في جهازك.</li>
-        <li>تضمين ملاحظة القرار في المشاركة أو التصدير الفردي اختياري ومغلق افتراضيًا.</li>
-        <li>تصدير النسخة الاحتياطية JSON يهدف إلى حفظ بياناتك كاملة، لذلك قد يتضمن ملاحظات القرارات ضمن النسخة الاحتياطية.</li>
-        <li>يمكن تصدير قرار واحد كـ PDF أو JSON.</li>
-        <li>يمكن تصدير نسخة احتياطية JSON واستيرادها لاحقًا داخل التطبيق.</li>
-        <li>عند الاستيراد، يتم فحص إصدار الملف وبنيته قبل حفظ أي بيانات.</li>
-        <li>يتم تخطي القرارات المكررة، واستبعاد المسودات غير المكتملة، وعدم استيراد التذكيرات كإشعارات مجدولة.</li>
+        <li>يمكنك مشاركة نتيجة القرار كنص أو صورة، أو تصدير تقرير PDF فردي، بنمط مختصر أو تفصيلي بحسب المخرج، بعد مراجعة
+          المحتوى في المعاينة وتأكيد المتابعة.</li>
+        <li>تُستبعد الملاحظة الشخصية والاختيار الفعلي وسببه وتاريخه افتراضيًا من المخرجات البشرية الفردية، ولا تُدرج
+          البيانات المسموح بها إلا إذا اخترت تضمينها صراحة، وفق خيارات المخرج وضوابط الخصوصية.</li>
+        <li>يُستبعد هدف القرار ومبررات التقييم افتراضيًا من المخرجات البشرية الفردية، ويمكن تضمينهما باختيار صريح في
+          النص التفصيلي وتقرير PDF الفردي التفصيلي فقط. ولا يُدرجان في الصورة أو المخرجات المختصرة، ويُستبعدان عند تفعيل
+          إخفاء أسماء الخيارات أو القيم المالية. ولا تُدرج مراجعات النتائج المنظمة في المخرجات البشرية.</li>
+        <li>يمكنك استبدال أسماء الخيارات بأسماء بديلة وإخفاء القيم المالية المنظمة، بما يشمل حدود الشروط المالية وأسباب
+          الأهلية التي تكشفها، في المخرجات البشرية المدعومة. ويُحجب نص سبب الاختيار الفعلي عند تفعيل إخفاء الأسماء أو
+          القيم المالية. وتؤثر هذه الخيارات في نسخة العرض فقط، دون تعديل البيانات الأصلية.</li>
+        <li>خيارات الحجب ليست وسيلة لإخفاء الهوية بالكامل؛ فقد تبقى معلومات حساسة في عناوين القرارات أو أسماء المعايير
+          أو الوحدات المخصصة أو الملاحظات وغيرها من النصوص الحرة التي يتضمنها المخرج. راجع المحتوى قبل مشاركته.</li>
+        <li>يمكنك تصدير قرار مكتمل منفرد بصيغة JSON بقيمه الأصلية دون تطبيق خيارات حجب المخرجات البشرية. وتُستبعد
+          الملاحظة والاختيار الفعلي وسببه وتاريخه ومراجعات النتائج وهدف القرار ومبررات التقييم افتراضيًا، مع إتاحة
+          خيارات صريحة لتضمين البيانات التي ترغب في نقلها. وقد يكشف تضمين المراجعات معلومات عن اختياراتك التاريخية حتى
+          إذا لم تختر تضمين الاختيار الحالي.</li>
+        <li>قد يتضمن ملف القرار الفردي معلومات ارتباطه بقرار سابق عند وجود علاقة محفوظة بينهما، دون تضمين سجل القرار
+          الأصلي تلقائيًا.</li>
+        <li>قد تتضمن ملفات JSON علامات تشير إلى بعض البيانات الشخصية التي استُبعدت اختياريًا عند التصدير. وتُحفظ هذه
+          العلامات عند الاستيراد وإعادة التصدير ما لم تستبدل البيانات المستبعدة بمحتوى جديد من خلال الإجراءات المخصصة
+          لذلك. ولا يستطيع التطبيق استعادة المحتوى الأصلي المستبعد الذي لا يتوفر في الملف.</li>
+        <li>يشمل ملخص PDF الشامل القرارات المكتملة النشطة والمؤرشفة، دون القوالب الشخصية أو تفاصيل المعايير أو الملاحظات
+          أو مراجعات النتائج المنظمة أو الهدف ومبررات التقييم، مع إتاحة خيارات الحجب المدعومة والمعاينة قبل تأكيد
+          التصدير.</li>
+        <li>تشمل النسخة الاحتياطية الشاملة بصيغة JSON جميع القرارات المكتملة النشطة والمؤرشفة وجميع القوالب الشخصية
+          المحفوظة، بما فيها البيانات الشخصية المحمولة المتاحة للقرارات، مثل الملاحظات والاختيارات والمراجعات والسياق
+          والمبررات وروابط النسخ. وتُصدّر بقيمها الأصلية دون تطبيق حجب المخرجات البشرية. ويمكن أن تحتوي النسخة على
+          قرارات فقط أو قوالب شخصية فقط أو كليهما.</li>
+        <li>لا تشمل النسخة الشاملة المسودة غير المكتملة أو تفضيلات التطبيق أو سجل حداثة النسخة الاحتياطية المحلي أو
+          الحالات المؤقتة للمختبر وتحليل الاستقرار والمثال التعليمي. ولا تستعيد عملية الاستيراد مواعيد التذكير السابقة.
+        </li>
+        <li>يعرض التطبيق مؤشرًا يبين ما إذا كان المحتوى المحمول الحالي للقرارات والقوالب الشخصية يطابق محتوى آخر نسخة
+          احتياطية شاملة أُنشئت محليًا وسُجل إنشاؤها بنجاح. ولا يراقب التطبيق الملفات التي حفظتها خارجه، ولا يضمن المؤشر
+          استمرار وجود الملف أو حفظه خارج مساحة التطبيق. ولا ينشئ التطبيق نسخًا احتياطية تلقائية أو يرفعها إلى خدمة
+          سحابية خاصة به.</li>
+        <li>ملفات JSON المصدّرة مفتوحة وغير مشفرة؛ نوصي بحفظها في مكان آمن وعدم مشاركتها إلا مع جهات موثوقة.</li>
+        <li>ينشئ التطبيق ملفات JSON وفق المخطط v3، ويدعم استيراد ملفات Decido الرسمية الفردية والشاملة بالمخططات v1 وv2
+          وv3 وفق عقد كل إصدار. ويتحقق من صحة الملفات قبل الحفظ، ويعرض معاينة للقرارات والقوالب الشخصية، ويتخطى السجلات
+          المكررة دون استبدال البيانات الموجودة أو تعديلها. ولا تُضاف البيانات إلا بعد موافقتك الصريحة. ولا يؤثر
+          الاستيراد على المسودة الحالية أو تفضيلات التطبيق، ولا يستعيد مواعيد التذكيرات أو يجدول إشعارات تلقائيًا.</li>
       </ul>
       <ul lang="en">
-        <li>You can share a decision result as text or an image using your device’s share system.</li>
-        <li>Including the decision note in sharing or single-decision export is optional and turned off by default.</li>
-        <li>JSON backup export is intended to preserve your full data, so it may include decision notes as part of the backup.</li>
-        <li>You can export a single decision as PDF or JSON.</li>
-        <li>You can export a JSON backup and import it later inside the app.</li>
-        <li>When importing, the file version and structure are checked before any data is saved.</li>
-        <li>Duplicate decisions are skipped, incomplete drafts are excluded, and reminders are not imported as scheduled
-          notifications.</li>
+        <li>You can share a decision result as text or an image, or export an individual PDF report, in compact or
+          detailed form as supported by the output, after reviewing its content in the preview and confirming that you
+          wish to proceed.</li>
+        <li>Personal notes, actual choices, and their reasons and dates are excluded by default from individual
+          human-readable outputs. Supported data are included only when you explicitly choose to include them, subject
+          to the output's options and privacy controls.</li>
+        <li>Decision goals and rating rationales are excluded by default from individual human-readable outputs. They
+          may be explicitly included only in detailed text and detailed individual PDF reports. They are not included in
+          images or compact outputs and are excluded when hiding option names or financial values. Structured outcome
+          reviews are not included in human-readable outputs.</li>
+        <li>You can replace option names with alternative labels and hide structured financial values, including
+          financial condition thresholds and eligibility reasons that reveal them, in supported human-readable outputs.
+          Free-text reasons for actual choices are hidden when option names or financial values are hidden. These
+          controls apply only to the presentation copy without modifying the original data.</li>
+        <li>Redaction is not a complete anonymization mechanism. Sensitive information may remain in decision titles,
+          criterion names, custom units, notes, or other free-text fields included in the output. Review the content
+          before sharing it.</li>
+        <li>You can export an individual completed decision as JSON with its original values, without applying
+          human-readable output redaction. Personal notes, actual choices, their reasons and dates, outcome reviews,
+          decision goals, and rating rationales are excluded by default, with explicit options to include the data you
+          wish to transfer. Including outcome reviews may reveal information about historical choices even if you choose
+          not to include the current choice.</li>
+        <li>An individual decision file may include its relationship to a previous decision when such a relationship is
+          stored, without automatically including the original decision record.</li>
+        <li>JSON files may contain indicators identifying certain personal data intentionally omitted during export.
+          These indicators are preserved during import and subsequent export unless you replace the omitted data with
+          new content through the designated controls. The app cannot restore the original omitted content that is
+          unavailable in the file.</li>
+        <li>The full PDF summary covers completed active and archived decisions, excluding personal templates, criterion
+          details, notes, structured outcome reviews, decision goals, and rating rationales, with supported redaction
+          options and a preview before export confirmation.</li>
+        <li>A full JSON backup includes all completed active and archived decisions and all saved personal templates,
+          including available portable decision data such as notes, actual choices, outcome reviews, context,
+          rationales, and version relationships. These data are exported in their original form without human-readable
+          output redaction. A full backup may contain decisions only, personal templates only, or both.</li>
+        <li>A full backup excludes the unfinished draft, app preferences, the local backup freshness record, and
+          temporary states of the Decision Lab, stability analysis, and interactive example. Importing does not restore
+          previous reminder schedules.</li>
+        <li>The app provides an indicator showing whether the current portable content of decisions and personal
+          templates matches the content of the last full backup successfully created and recorded locally. The app does
+          not monitor files saved outside it, and the indicator does not guarantee that the file still exists or has
+          been saved outside the app's storage. The app does not automatically create backups or upload them to its own
+          cloud service.</li>
+        <li>Exported JSON files are open and unencrypted; we recommend storing them safely and sharing them only with
+          trusted recipients.</li>
+        <li>The app creates JSON files using schema v3 and supports importing official Decido single and full JSON files
+          using schemas v1, v2, and v3, according to each version's format. It validates files before saving, previews
+          decisions and personal templates, and skips duplicate records without overwriting or modifying existing data.
+          Data are added only after your explicit confirmation. Importing does not affect your current draft or app
+          preferences, restore reminder schedules, or automatically schedule notifications.</li>
       </ul>
-      <div class="note" lang="ar">ملفات المشاركة والتصدير تُنشأ محليًا داخل مساحة التطبيق أو عبر نظام جهازك. يتحكم
-        المستخدم في مكان حفظها أو مشاركتها.</div>
-      <div class="note" lang="en">Share and export files are created locally within the app space or through your device
-        system. You control where they are saved or shared.</div>
+      <div class="note" lang="ar">تُنشأ ملفات التصدير والمشاركة محليًا في مساحة التخزين المؤقتة للتطبيق. وأنت من يحدد
+        طريقة حفظها أو مشاركتها عبر جهازك. إن إنشاء الملف أو فتح واجهة المشاركة لا يضمن حفظه خارج التطبيق أو وصوله إلى
+        الجهة المقصودة. وقد يحذف نظام التشغيل الملفات المؤقتة، لذا احتفظ بنسخك المهمة في مكان آمن.</div>
+      <div class="note" lang="en">Export and share files are created locally in the app's temporary storage. You control
+        how they are saved or shared through your device. Creating a file or opening the system share interface does not
+        guarantee that the file has been saved outside the app or delivered to its intended recipient. The operating
+        system may remove temporary files, so keep important copies in a secure location.</div>
     </section>
 
     <section>
-      <h2 lang="ar">7. إرسال الملاحظات والتواصل</h2>
-      <h2 lang="en">7. Feedback and Contact</h2>
-
-      <p lang="ar">
-        إذا اخترت إرسال ملاحظة من داخل التطبيق، قد يتم فتح تطبيق البريد على جهازك مع قالب رسالة جاهز.
-        يتضمن القالب نص الملاحظة الذي تكتبه، ونوع الملاحظة، واسم التطبيق، ورقم الإصدار فقط.
-      </p>
-      <p lang="en">
-        If you choose to send feedback from inside the app, your device’s email app may open with a prepared message template.
-        The template includes the feedback text you write, the feedback type, the app name, and the app version only.
-      </p>
-
+      <h2 lang="ar">7. إرسال الملاحظات والتواصل المباشر</h2>
+      <h2 lang="en">7. Feedback and Direct Contact</h2>
+      <p lang="ar">إذا اخترت إرسال ملاحظة أو اقتراح أو إبلاغ عن مشكلة من شاشة "عن التطبيق":</p>
+      <p lang="en">If you choose to send feedback, suggestions, or report an issue via the "About" screen:</p>
       <ul lang="ar">
-        <li>لا يتم إرسال الملاحظة تلقائيًا من داخل التطبيق.</li>
-        <li>لا يتم تضمين قراراتك أو ملاحظات قراراتك أو ملفات النسخ الاحتياطي أو معرفات القرارات.</li>
-        <li>قد يظهر بريدك الإلكتروني للمطور إذا أرسلت الرسالة من تطبيق البريد الخاص بك.</li>
-        <li>إذا تعذر فتح تطبيق البريد، يمكنك نسخ قالب الرسالة وإرساله يدويًا.</li>
+        <li>لا يُرسل التطبيق أي رسالة تلقائيًا؛ بل يجهز قالب رسالة ويفتح تطبيق البريد الإلكتروني في جهازك لتراجعه وترسله
+          بنفسك.</li>
+        <li>لا يتضمن قالب الرسالة بيانات قراراتك أو قوالبك الشخصية أو اختياراتك الفعلية أو مراجعاتك أو ملاحظاتك أو سياق
+          القرار ومبرراته تلقائيًا؛ ويقتصر على نوع الملاحظة ونص رسالتك واسم التطبيق ورقم إصداره.</li>
+        <li>يتلقى المطور عنوان بريدك الإلكتروني ومحتوى الرسالة التي ترسلها طوعًا عند إرسالها من تطبيق بريدك، ويُستخدم
+          ذلك فقط للرد على استفسارك.</li>
+        <li>إذا تعذر فتح تطبيق البريد، يمكنك نسخ القالب وعنوان التواصل لإرساله يدويًا.</li>
       </ul>
-
       <ul lang="en">
-        <li>Feedback is not sent automatically by the app.</li>
-        <li>Your decisions, decision notes, backup files, and decision identifiers are not included.</li>
-        <li>Your email address may be visible to the developer if you send the message from your email app.</li>
-        <li>If the email app cannot be opened, you can copy the message template and send it manually.</li>
+        <li>The app does not send messages automatically; it prepares a draft template and opens your device email app
+          for you to review and send yourself.</li>
+        <li>The message template does not automatically include your decisions, personal templates, actual choices,
+          outcome reviews, notes, decision context, or rationales. It is limited to the feedback type, your message
+          text, app name, and version number.</li>
+        <li>The developer receives your email address and message contents that you voluntarily transmit when sending
+          from your email client, used solely to address your feedback.</li>
+        <li>If the email app cannot be opened, you can copy the template and contact address to send it manually.</li>
       </ul>
     </section>
 
     <section>
-      <h2 lang="ar">8. الصلاحيات والوصول للملفات</h2>
+      <h2 lang="ar">8. الصلاحيات والوصول إلى الملفات</h2>
       <h2 lang="en">8. Permissions and File Access</h2>
-      <p lang="ar">قد يستخدم التطبيق منتقي ملفات النظام عندما تختار استيراد نسخة احتياطية JSON. يمنح منتقي النظام
-        التطبيق وصولًا مؤقتًا إلى الملف الذي تختاره فقط.</p>
-      <p lang="en">The app may use the system file picker when you choose to import a JSON backup. The system picker
-        gives the app temporary access only to the file you select.</p>
+      <p lang="ar">يطلب التطبيق الحد الأدنى من الأذونات اللازمة لأداء وظائفه المحلية:</p>
+      <p lang="en">The app requests minimal permissions necessary for its local functionality:</p>
       <ul lang="ar">
-        <li>لا يحتاج التطبيق إلى صلاحيات تخزين واسعة لاستيراد ملف تختاره بنفسك.</li>
-        <li>لا يقرأ التطبيق ملفات أخرى من جهازك دون اختيارك.</li>
-        <li>قد يحتاج التطبيق إلى إذن الإشعارات فقط عند إضافة تذكير.</li>
+        <li><strong>إذن الإشعارات:</strong> يُطلب عند جدولة موعد تذكير لقرار محدد أو إعادة محاولة
+          جدولته بناءً على إجراء منك، لتنبيهك محليًا في الموعد المختار دون أن يضمن ذلك وصول الإشعار.</li>
+        <li><strong>إذن استعادة تنبيهات النظام عند إعادة التشغيل:</strong> مصرح به في حزمة
+          Android لإتاحة إعادة جدولة التذكيرات المحلية القائمة بعد إعادة تشغيل الجهاز وفق ما يدعمه النظام، دون ضمان مطلق
+          لعدم تأثر التنبيه بإعدادات توفير الطاقة.</li>
+        <li><strong>الوصول إلى الملفات:</strong> يستخدم التطبيق منتقي ملفات النظام (File Picker) عند الاستيراد، مما
+          يمنحه وصولًا مؤقتًا محصورًا بالملف الذي تختاره لنقل القرارات والقوالب الشخصية فقط دون صلاحية تخزين عامة. أما
+          التصدير والمشاركة فيتمان عبر واجهة المشاركة القياسية أو حفظ الملفات المتاح في نظام جهازك.</li>
       </ul>
       <ul lang="en">
-        <li>The app does not require broad storage permissions to import a file you choose.</li>
-        <li>The app does not read other files from your device without your selection.</li>
-        <li>The app may need notification permission only when you add a reminder.</li>
+        <li><strong>Notification permission (POST_NOTIFICATIONS):</strong> Requested when scheduling a reminder for a
+          specific decision or retrying its scheduling following an action initiated by you, to notify you locally at
+          the chosen time without guaranteeing notification delivery.</li>
+        <li><strong>Boot completed permission (RECEIVE_BOOT_COMPLETED):</strong> Declared in the Android package to
+          allow rescheduling active local reminders after device restart as supported by the OS, without absolute
+          guarantee against device power-saving restrictions.</li>
+        <li><strong>File access:</strong> The app uses the system File Picker for importing, granting temporary access
+          restricted solely to the file you select for transferring decisions and personal templates without broad
+          storage permissions. Exporting and sharing utilize the native system share sheet or file-saving mechanisms on
+          your device.</li>
       </ul>
     </section>
 
     <section>
-      <h2 lang="ar">9. مشاركة البيانات مع أطراف خارجية</h2>
-      <h2 lang="en">9. Sharing Data with Third Parties</h2>
-      <p lang="ar">لا يشارك تطبيق احسم قراراتك أو بياناتك المحلية مع أطراف خارجية. لا توجد مزامنة حسابية أو خادم خارجي
-        لتخزين قراراتك داخل التطبيق.</p>
-      <p lang="en">Decido does not share your decisions or local data with third parties. There is no account sync or
-        external server used to store your in-app decisions.</p>
-      <p lang="ar">الاستثناء الوحيد هو ما تختار أنت مشاركته أو تصديره أو إرساله يدويًا باستخدام تطبيق أو خدمات خارجية
-        على جهازك.</p>
-      <p lang="en">The only exception is what you choose to share, export, or send manually using external apps or
-        services on your device.</p>
+      <h2 lang="ar">9. أطراف خارجية وخدمات النظام</h2>
+      <h2 lang="en">9. Third Parties and System Services</h2>
+      <p lang="ar">لا يرسل التطبيق قراراتك أو قوالبك الشخصية أو اختيارك الفعلي أو مراجعاتك أو مبررات تقييماتك إلى أطراف
+        خارجية لأغراض تجارية أو تتبعية، ولا يعالجها عبر خوادم خارجية. ولا يوفر التطبيق حسابات مستخدمين أو مزامنة سحابية
+        خاصة به.</p>
+      <p lang="en">The app does not send your decisions, personal templates, actual choices, outcome reviews, or rating
+        rationales to third parties for commercial or tracking purposes, nor does it process them through external
+        servers. The app does not provide user accounts or its own cloud synchronization service.</p>
+      <p lang="ar">تتم عمليات المشاركة والتواصل الخارجي التي يوفرها التطبيق بناءً على اختيارك الصريح عبر نظام جهازك (مثل
+        فتح تطبيق البريد، أو تصفح الروابط عبر متصفحك الخارجي، أو مشاركة الملفات عبر تطبيقات أخرى تختارها). وتخضع تلك
+        التفاعلات لسياسات خصوصية الخدمات المعنية وقد تتطلب اتصالاً بالإنترنت.</p>
+      <p lang="en">Sharing and external communication features provided by the app occur based on your explicit choice
+        through your device system (such as opening the email app, browsing links in your external browser, or sharing
+        files with other apps you select). These interactions are governed by the privacy policies of the respective
+        services and may require internet connectivity.</p>
+      <p lang="ar">مصادر التقييم التي تدونها في مبرراتك تُعامل بوصفها نصوصًا محلية. ولا يجلب التطبيق محتوى الروابط أو
+        الأسعار أو المصادر تلقائيًا، ولا يرسل هذه النصوص إلى خدمات خارجية للتحقق منها.</p>
+      <p lang="en">Rating sources entered in your rationales are treated as local text. The app does not automatically
+        retrieve linked content, prices, or sources, or send these texts to external services for verification.</p>
     </section>
 
     <section>
-      <h2 lang="ar">10. حذف البيانات</h2>
-      <h2 lang="en">10. Deleting Data</h2>
-      <p lang="ar">يمكنك حذف قرار واحد أو حذف مجموعة من القرارات حسب حالتها، أو حذف جميع القرارات من داخل التطبيق. يتيح التطبيق الخيارات التالية:</p>
-      <p lang="en">You can delete a single decision, delete decisions by status group, or delete all decisions from inside the app. The app offers the following options:</p>
+      <h2 lang="ar">10. حذف البيانات والتحكم والسيادة</h2>
+      <h2 lang="en">10. Deleting Data, User Control, and Sovereignty</h2>
+      <p lang="ar">يمكنك إدارة بياناتك المحفوظة داخل التطبيق وحذفها محليًا باستخدام الخيارات المتاحة:</p>
+      <p lang="en">You can manage and delete data stored within the app using the available local controls:</p>
       <ul lang="ar">
-        <li>حذف قرار واحد منفردًا.</li>
+        <li>حذف قرار منفرد وما يتبعه من ملاحظات واختيار فعلي ومراجعات وهدف ومبررات وبيانات محفوظة مرتبطة به، مع محاولة
+          إلغاء إشعاره لدى نظام التشغيل. ولا يؤدي حذف القرار إلى حذف نسخه المستقلة المرتبطة به تلقائيًا.</li>
+        <li>يمكنك تعديل الاختيار الفعلي أو مسحه، وتعديل مراجعات النتائج أو حذفها، دون تغيير النتيجة الحسابية المحفوظة.
+        </li>
+        <li>تبقى المراجعات السابقة محفوظة ومرتبطة بالاختيار وقت تسجيلها، حتى عند تغيير الاختيار الحالي أو مسحه.</li>
+        <li>يمكنك تحرير الملاحظات والهدف ومبررات التقييم أو حذفها. وتُحذف المبررات التابعة لخيار أو معيار عند حذفه أثناء
+          بناء القرار.</li>
+        <li>يمكنك تعديل قوالبك الشخصية أو حذفها فرديًا من شاشة القوالب، دون التأثير على القرارات التي سبق إنشاؤها منها.
+        </li>
+        <li>لا يؤدي حذف القرارات، بما في ذلك حذف جميع القرارات المكتملة، إلى حذف القوالب الشخصية.</li>
         <li>حذف القرارات النشطة فقط دون المساس بالمؤرشفة.</li>
         <li>حذف القرارات المؤرشفة فقط دون المساس بالنشطة.</li>
-        <li>حذف جميع القرارات (النشطة والمؤرشفة وأي مسودات غير مكتملة)، مع إمكانية طلب كلمة تأكيد كتابية عند كثرة القرارات.</li>
-        <li>لا يؤثر أي من خيارات الحذف على إعدادات اللغة أو المظهر أو العملة الافتراضية.</li>
+        <li>عند حذف جميع القرارات المكتملة، تبقى المسودة غير المكتملة محفوظة افتراضيًا. ويمكنك تضمينها في الحذف باختيار
+          صريح وتأكيد مستقل، أو حذفها من خلال الإجراء المخصص لها عند بدء قرار جديد.</li>
+        <li>يوضح التطبيق نطاق الحذف وعدد القرارات المشمولة قبل التأكيد، ويطلب كتابة عبارة تأكيد نصية عند حذف 10 قرارات
+          مكتملة فأكثر لمنع الحذف بالخطأ.</li>
+        <li>لا يؤدي حذف القرارات إلى إعادة ضبط التفضيلات العامة للتطبيق، مثل المظهر واللغة والعملة الافتراضية وتفضيلات
+          التذكيرات، ويبقى سجل آخر إنشاء شامل للنسخة الاحتياطية محفوظًا محليًا، مع تحديث حالة الحداثة بحسب محتوى
+          القرارات والقوالب الشخصية المتبقي.</li>
+        <li>الحذف نهائي بالنسبة إلى البيانات المحذوفة داخل التطبيق، ولا يحذف الملفات التي سبق تصديرها أو مشاركتها، ولا
+          النسخ المحتملة التي احتفظ بها نظام التشغيل أو الخدمات الخارجية التي استخدمتها.</li>
       </ul>
       <ul lang="en">
-        <li>Delete a single decision individually.</li>
-        <li>Delete active decisions only, without affecting archived ones.</li>
-        <li>Delete archived decisions only, without affecting active ones.</li>
-        <li>Delete all decisions (active, archived, and any incomplete drafts), with a written confirmation word required when the count is large.</li>
-        <li>None of the deletion options affect language, appearance, or default currency settings.</li>
+        <li>Delete an individual decision and its associated notes, actual choice, reviews, goal, rationales, and
+          related stored data, while the app attempts to cancel its system notification. Deleting a decision does not
+          automatically delete its independently stored related versions.</li>
+        <li>You can edit or clear your actual choice and edit or delete outcome reviews without changing the saved
+          calculation result.</li>
+        <li>Previous reviews remain stored and associated with the choice at the time of recording, even if the current
+          choice is changed or cleared.</li>
+        <li>You can edit or delete notes, decision goals, and rating rationales. Rationales associated with an option or
+          criterion are removed when that item is deleted during decision building.</li>
+        <li>You can edit or individually delete your personal templates from the Templates screen without affecting
+          decisions previously created from them.</li>
+        <li>Deleting decisions, including deleting all completed decisions, does not delete personal templates.</li>
+        <li>Delete active decisions only without affecting archived ones.</li>
+        <li>Delete archived decisions only without affecting active ones.</li>
+        <li>When deleting all completed decisions, the unfinished draft is retained by default. You may include it in
+          the deletion through an explicit selection and separate confirmation, or delete it through its dedicated
+          action when starting a new decision.</li>
+        <li>The app indicates the deletion scope and count of affected decisions prior to confirmation, requiring a
+          written confirmation phrase when deleting 10 or more completed decisions to prevent accidental loss.</li>
+        <li>Deleting decisions does not reset general app preferences such as appearance, language, default currency, or
+          reminder preferences. The record of the last full backup creation remains stored locally, while its freshness
+          status is updated according to the remaining decision and personal template content.</li>
+        <li>Deletion is final for the data removed within the app. It does not delete files previously exported or
+          shared, or potential copies retained by the operating system or external services you have used.</li>
       </ul>
     </section>
 
     <section>
       <h2 lang="ar">11. خصوصية الأطفال</h2>
       <h2 lang="en">11. Children’s Privacy</h2>
-      <p lang="ar">التطبيق لا يطلب إنشاء حساب ولا يجمع معلومات شخصية مباشرة. إذا كنت ولي أمر وتعتقد أن طفلاً أرسل
-        معلومات شخصية عبر وسيلة خارجية، يمكنك التواصل معنا لطلب المساعدة.</p>
-      <p lang="en">The app does not require an account and does not directly collect personal information. If you are a
-        parent or guardian and believe that a child sent personal information through an external method, you may
-        contact us for assistance.</p>
+      <p lang="ar">التطبيق موجه للاستخدام العام كمساعد قرار شخصي. لا يتطلب استخدام التطبيق إنشاء حساب أو تقديم بيانات
+        تعريف شخصية للمطور، ولا يتضمن إعلانات تجارية أو غرف محادثة عامة. إذا كان لدى أولياء الأمور أي استفسارات أو مخاوف
+        تتعلق بالخصوصية، فيمكنهم التواصل مباشرة مع المطور عبر البريد الإلكتروني.</p>
+      <p lang="en">The app is intended for general use as a personal decision tool. Using the app does not require
+        creating an account or providing personal identifiers to the developer, and it contains no advertisements or
+        public chat rooms. If parents or guardians have any questions or privacy concerns, they can contact the
+        developer directly via email.</p>
     </section>
 
     <section>
-      <h2 lang="ar">12. أمان البيانات</h2>
-      <h2 lang="en">12. Data Security</h2>
-      <p lang="ar">لأن بياناتك محفوظة محليًا على جهازك، فإن أمانها يعتمد أيضًا على أمان جهازك ونظام التشغيل. ننصح
-        باستخدام قفل شاشة وتحديث نظام الجهاز بانتظام.</p>
-      <p lang="en">Because your data is stored locally on your device, its security also depends on your device and
-        operating system security. We recommend using a screen lock and keeping your device updated.</p>
+      <h2 lang="ar">12. أمان البيانات والمسؤولية</h2>
+      <h2 lang="en">12. Data Security and Responsibility</h2>
+      <p lang="ar">تُحفظ بيانات التطبيق محليًا على جهازك، ولذلك فإن أمانها يرتبط بإجراءات الأمان المطبقة على جهازك ونظام
+        التشغيل:</p>
+      <p lang="en">App data is stored locally on your device, meaning its security depends on the protective measures
+        applied to your device and operating system:</p>
+      <ul lang="ar">
+        <li>نوصي بتفعيل قفل الشاشة (برمز مرور أو بصمة) وتحديث نظام تشغيل جهازك باستمرار.</li>
+        <li>ملفات التصدير والنسخ الاحتياطي (JSON وPDF) غير مشفرة بطبيعتها؛ تقع على عاتقك مسؤولية حفظ هذه الملفات في
+          أماكن آمنة وتجنب مشاركتها مع أطراف غير موثوقة.</li>
+        <li>قد تحتوي النسخة الاحتياطية الشاملة على معلومات شخصية أو حساسة أدخلتها في قراراتك واختياراتك ومراجعاتك
+          وقوالبك ومبررات تقييماتك. ولا يوفر التطبيق في نسخته الحالية تشفيرًا خاصًا لملفات النسخ الاحتياطي أو قفلًا
+          مستقلًا للتطبيق.</li>
+        <li>البصمة الرقمية المستخدمة للتحقق من حداثة محتوى القرارات والقوالب الشخصية ليست وسيلة لتشفير الملف أو توقيعه
+          رقميًا أو ضمان سلامته خارج التطبيق.</li>
+      </ul>
+      <ul lang="en">
+        <li>We recommend enabling device screen lock (passcode or biometrics) and keeping your operating system updated.
+        </li>
+        <li>Exported files and backups (JSON and PDF) are unencrypted by design; you are responsible for storing these
+          files securely and avoiding sharing them with untrusted parties.</li>
+        <li>A full backup may contain personal or sensitive information entered in your decisions, actual choices,
+          reviews, templates, and rating rationales. The current app version does not provide dedicated backup file
+          encryption or a separate app lock.</li>
+        <li>The digital fingerprint used to check the freshness of decision and personal template content does not
+          encrypt or digitally sign the file, or guarantee its integrity outside the app.</li>
+      </ul>
     </section>
 
     <section>
-      <h2 lang="ar">13. تغييرات سياسة الخصوصية</h2>
-      <h2 lang="en">13. Changes to This Privacy Policy</h2>
-      <p lang="ar">قد يتم تحديث هذه السياسة عند إضافة ميزات جديدة أو تحسين طريقة توضيح الخصوصية. عند حدوث تغيير مهم،
-        يمكن تحديث هذه الصفحة أو الإشارة إلى ذلك داخل التطبيق.</p>
-      <p lang="en">This policy may be updated when new features are added or when the privacy explanation is improved.
-        If an important change occurs, this page may be updated or the change may be mentioned inside the app.</p>
+      <h2 lang="ar">13. خصوصية صفحة الويب هذه</h2>
+      <h2 lang="en">13. Privacy of This Webpage</h2>
+      <p lang="ar">تُعرض هذه الصفحة لتوضيح سياسة الخصوصية. لا تستخدم الصفحة ملفات تعريف الارتباط التتبعية أو أدوات
+        تحليلات الزوار. الاستخدام الوحيد للتخزين المحلي في المتصفح ينحصر في حفظ تفضيل
+        اللغة المختارة (العربية أو الإنجليزية) عبر المفتاح <code>decido_privacy_lang</code> لتسهيل عرض الصفحة في
+        الزيارات التالية. يمكنك إزالة هذا التفضيل بمسح بيانات الموقع من إعدادات متصفحك. وقد تعالج خدمة استضافة الصفحة
+        بيانات اتصال تقنية لازمة لتقديمها، وفق سياسات مزود الاستضافة. ولا تستخدم الصفحة نفسها أدوات تتبع أو تحليلات
+        للزوار.</p>
+      <p lang="en">This page is provided to present the privacy policy. The page does not use tracking cookies or
+        visitor analytics tools. The sole use of browser local storage (localStorage) is restricted to remembering your
+        preferred language toggle (Arabic or English) via the key <code>decido_privacy_lang</code> for convenience on
+        subsequent visits. You can remove this preference by clearing the site's data in your browser settings. The
+        webpage hosting service may process technical connection data needed to deliver the page, subject to its
+        provider's policies. The webpage itself does not use visitor tracking or analytics tools.</p>
+    </section>
+
+    <section>
+      <h2 lang="ar">14. تحديثات وتغييرات سياسة الخصوصية</h2>
+      <h2 lang="en">14. Changes to This Privacy Policy</h2>
+      <p lang="ar">قد يتم تحديث هذه السياسة عند إدخال تحسينات على ميزات التطبيق أو لتوضيح الممارسات الوظيفية. عند إجراء
+        أي تعديل، سيتم تحديث تاريخ "آخر تحديث" في أعلى هذه الصفحة. وفي حال وجود تغييرات مهمة، يمكن الإشارة إليها داخل
+        شاشة "ما الجديد" في التطبيق.</p>
+      <p lang="en">This policy may be updated as app features evolve or to clarify functional practices. When revisions
+        occur, the "Last updated" date at the top of this page will be revised. If significant changes occur, they may
+        be highlighted in the app's "What's New" screen.</p>
     </section>
 
     <footer>
-      <span dir="rtl" lang="ar">جميع الحقوق محفوظة © <bdi>2026</bdi> احسم.</span>
+      <span dir="rtl" lang="ar">جميع الحقوق محفوظة © <bdi>2026</bdi>احسم.</span>
       <span dir="ltr" lang="en">© <bdi>2026</bdi> Decido — All rights reserved.</span>
     </footer>
   </main>
